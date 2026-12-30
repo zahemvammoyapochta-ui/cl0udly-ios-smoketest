@@ -1,0 +1,12 @@
+Проверка Деплоя — установка на iPhone
+================================
+1. Откройте папку www (или весь проект) на HTTPS-хостинге:
+   GitHub Pages, Netlify Drop (https://app.netlify.com/drop), Cloudflare Pages.
+   Либо локально: python3 -m http.server 8000  ->  http://<IP>:8000
+2. На iPhone откройте ссылку в Safari.
+3. Поделиться -> «На экран „Домой“» -> Добавить.
+4. Иконка появится на рабочем столе, приложение откроется полноэкранно и работает офлайн.
+
+Для нативного .ipa (App Store / TestFlight):
+   cd deploy-test && cap add ios && cap sync
+   Сборка и подпись требуют macOS + Xcode или облачный Mac (Codemagic / GitHub Actions).
